@@ -1,0 +1,5 @@
+interface:
+  display_name: "Skill 雷达 · Skill Radar"
+  short_description: "开工前从已安装的 Skill 中找到最适合当前任务的一个"
+  icon_small: "./assets/icon.svg"
+  default_prompt: "$skill-radar 帮我选一个适合当前任务的 Skill，并给出选择理由和调用示例。"
