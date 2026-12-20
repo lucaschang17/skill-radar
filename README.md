@@ -4,6 +4,8 @@
 
 **开工前，从你已安装的 Codex Skill 里选出适合当前任务的一个。**
 
+装了很多 Codex Skill，开工时却记不清该用哪个？输入 `$skill-radar`，用一句话描述你想做的事。它会根据任务、指定工具和交付格式，从可用的 Skill 中给出首选、选择理由和一条可直接复制的调用示例。你也可以用它比较同类 Skill、按用途盘点，或加上「选好后直接做」，让 Codex 接着完成原任务。
+
 Find, compare, and understand installed Codex agent skills before you start a task.
 
 [English README](README.en.md) · [安装](#安装到-codex) · [发布素材](docs/publish.md)
